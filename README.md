@@ -38,6 +38,7 @@ Construí el sitio **directamente en InfinityFree** (WordPress instalado con Sof
 **Problemas que tuve y cómo los resolví:**
 - *Contact Form 7 no se instalaba* porque su última versión pedía un WordPress más nuevo: actualicé WordPress de 7.0.2 a 7.1.5 (y los plugins y temas pendientes) y se instaló sin problemas.
 - *El acceso automático desde Softaculous quedaba en blanco*: entré directamente por `/wp-admin`.
+- *El 16-12-2026 los correos dejaron de salir* («SMTP Error: Could not authenticate»): Gmail había invalidado la contraseña de aplicación. Creé una nueva en la cuenta de Google, la pegué en **WP Mail SMTP > Ajustes** y la prueba de **WP Mail SMTP > Herramientas** salió bien.
 - *El formulario no enviaba correos*: InfinityFree gratis bloquea la función `mail()` de PHP. Instalé **WP Mail SMTP** y lo configuré con el servidor SMTP de Gmail (`smtp.gmail.com`, puerto 587, TLS) usando una contraseña de aplicación de Google.
 
 ## Respaldo y reinstalación en otro servidor
