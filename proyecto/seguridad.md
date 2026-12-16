@@ -6,9 +6,9 @@ Revisión del sitio en producción con la guía [`buenas-practicas-seguridad.md`
 
 | # | Práctica | Cómo la aplico en For Magos | Dónde se revisa |
 |---|---|---|---|
-| 1 | Todo actualizado | Actualicé WordPress de 7.0.2 a 7.1.5, y los temas y plugins pendientes (fue lo que permitió instalar Contact Form 7). | **Escritorio > Actualizaciones** |
+| 1 | Todo actualizado | Actualicé WordPress de 7.0.2 a 7.1.5, y los temas y plugins pendientes (fue lo que permitió instalar Contact Form 7). Al 16-12-2026 hay nuevas actualizaciones pendientes (WordPress 7.2 y plugins): se aplican después de un respaldo. | **Escritorio > Actualizaciones** |
 | 2 | Contraseña fuerte y única | Contraseña de 12 caracteres o más, distinta de la de otros sitios, guardada en un gestor de contraseñas. La contraseña de aplicación de Gmail que usa WP Mail SMTP es exclusiva para el sitio. | **Usuarios > Perfil** |
-| 3 | Usuario distinto de «admin» | El administrador tiene otro nombre de usuario y el nombre visible no es el correo. | **Usuarios > Todos los usuarios** |
+| 3 | Usuario distinto de «admin» | **Pendiente:** el administrador actual se llama `admin`. Paso a seguir: crear un usuario Administrador nuevo con otro nombre, entrar con él, borrar `admin` y atribuir su contenido al nuevo usuario. Mientras tanto, Loginizer limita los intentos de acceso. | **Usuarios > Añadir nuevo** |
 | 4 | HTTPS | El sitio carga con `https://` (Lighthouse lo confirma en Buenas prácticas: 100). | Barra del navegador |
 | 5 | Pocos plugins, de fuentes confiables | Todos los plugins vienen del repositorio oficial. Los que no son de la etapa 1 (WooCommerce, Smush, Wordfence) no están instalados. | **Plugins > Plugins instalados** |
 | 6 | Copias de seguridad | BackWPup con base de datos, archivos y lista de plugins; el `.zip` se descarga al computador (fuera del servidor). Pasos en el [`README.md`](../README.md#respaldo-y-reinstalación-en-otro-servidor). | **BackWPup > Respaldos** |
