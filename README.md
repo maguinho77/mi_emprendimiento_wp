@@ -1,9 +1,9 @@
 # For Magos · Sitio WordPress
 
 **Sitio en producción:** https://formagos.infinityfreeapp.com
-**Prototipo en Stitch:** (enlace del proyecto de Stitch de la Fase 3)
+**Prototipo y design system (Parcial 02):** [`DESIGN.md`](https://github.com/maguinho77/mi-emprendimiento/blob/main/DESIGN.md) · [pantallas para Stitch](https://github.com/maguinho77/mi-emprendimiento/blob/main/docs/09-spec-diseno.md)
 **Repo del Parcial 02:** https://github.com/maguinho77/mi-emprendimiento
-**Autor/a:** (nombre y sección)
+**Autor/a:** maguinho77 · Sitios Web y Landing Pages (MKA1203), Duoc UC · Evaluación 03
 
 ## Contexto de la web
 
@@ -85,7 +85,15 @@ Respaldo de emergencia sin plugin: desde el panel de InfinityFree, **phpMyAdmin 
 ## Páginas y entradas
 
 - **Páginas:** Inicio · Catálogo · Sobre Nosotros · Guía de Tallas y Envíos · Contacto
-- **Entradas del blog:** no tiene en la etapa 1; el blog «Historias y Coleccionismo Camisetero» quedó para la etapa 2.
+- **Entradas del blog (categoría «Coleccionismo»):** 3 entradas con SEO en Yoast. Textos, frase clave, meta descripción y slug de cada una en [`proyecto/entradas-blog.md`](proyecto/entradas-blog.md):
+  1. Cómo reconocer una camiseta de fútbol original: 6 detalles que no fallan
+  2. Camisetas retro de fútbol: guía para empezar tu colección
+  3. Cómo cuidar tu camiseta de fútbol para que dure años
+- El blog extendido «Historias y Coleccionismo Camisetero» (1 artículo cada 2 semanas) sigue en el plan de la etapa 2.
+
+## Seguridad
+
+Las siete buenas prácticas aplicadas al sitio, la protección de la etapa 1 (Loginizer, comentarios cerrados) y la checklist de mantención están en [`proyecto/seguridad.md`](proyecto/seguridad.md).
 
 ## Cómo me organicé
 
@@ -96,6 +104,33 @@ Mi plan y mi plan B están en [`proyecto/decisiones.md`](proyecto/decisiones.md)
 - Plan de continuidad (etapa 2 de mi web): [`proyecto/plan-de-continuidad.md`](proyecto/plan-de-continuidad.md)
 - Análisis de rendimiento con Lighthouse: [`proyecto/lighthouse.md`](proyecto/lighthouse.md)
 
+## Estructura del repositorio
+
+```
+mi_emprendimiento_wp/
+├── README.md                      ← este archivo: contexto, requisitos, respaldo y reinstalación
+├── indicaciones/                  ← pautas del docente (no se modifican)
+├── tema-base/                     ← tema en blanco del curso (no se usa: activé el Plan B)
+└── proyecto/
+    ├── decisiones.md              ← Entrega 2 + corrección del checkpoint (cambios y decisión de pivotear)
+    ├── astra-css-adicional.css    ← CSS adicional pegado en Apariencia > Personalizar
+    ├── entradas-blog.md           ← las 3 entradas del blog con sus datos de Yoast
+    ├── seguridad.md               ← buenas prácticas de seguridad y mantención
+    ├── plan-de-continuidad.md     ← Entrega 4: etapa 2 del sitio
+    └── lighthouse.md              ← Entrega 4: análisis de rendimiento
+```
+
+Como uso un tema descargado, mis `.md` quedan directamente en `proyecto/` (sin carpeta `documentacion/`), tal como indica la pauta.
+
+## Estado de las entregas
+
+| # | Entrega | Qué se entregó | Dónde está |
+|---|---|---|---|
+| 1 | Publica tu sitio | WordPress en producción en InfinityFree | https://formagos.infinityfreeapp.com |
+| 2 | Decisiones de tu sitio | Plugins, 5 páginas, Gantt y Plan B | [`proyecto/decisiones.md`](proyecto/decisiones.md) |
+| 3 | Checkpoint | Astra activo, Inicio y Contacto en el menú, 3 entradas y `decisiones.md` corregido | [`decisiones.md`](proyecto/decisiones.md#cambios-respecto-de-la-sumativa-2) · [`entradas-blog.md`](proyecto/entradas-blog.md) |
+| 4 | Entrega final | Sitio con tema activo, formulario funcionando, README, plan de continuidad y Lighthouse | Este README · [`plan-de-continuidad.md`](proyecto/plan-de-continuidad.md) · [`lighthouse.md`](proyecto/lighthouse.md) |
+
 ## Uso de IA
 
-- **Claude:** me ayudó a instalar y configurar WordPress en InfinityFree, personalizar Astra con el CSS de For Magos, configurar Contact Form 7 y redactar este README, el plan de continuidad y el análisis de Lighthouse. Revisé los textos y puedo explicar cada paso.
+- **Claude:** me ayudó a instalar y configurar WordPress en InfinityFree, personalizar Astra con el CSS de For Magos, configurar Contact Form 7 redactar este README, el plan de continuidad y el análisis de Lighthouse, completar la sección de cambios de `decisiones.md`, escribir los borradores de las 3 entradas del blog y armar la checklist de seguridad. Revisé los textos y puedo explicar cada paso.
