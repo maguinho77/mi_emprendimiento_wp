@@ -6,12 +6,12 @@ Revisión del sitio en producción con la guía [`buenas-practicas-seguridad.md`
 
 | # | Práctica | Cómo la aplico en For Magos | Dónde se revisa |
 |---|---|---|---|
-| 1 | Todo actualizado | Actualicé WordPress de 7.0.2 a 7.1.5, y los temas y plugins pendientes (fue lo que permitió instalar Contact Form 7). Al 16-12-2026 hay nuevas actualizaciones pendientes (WordPress 7.2 y plugins): se aplican después de un respaldo. | **Escritorio > Actualizaciones** |
+| 1 | Todo actualizado | Actualicé WordPress de 7.0.2 a 7.1.5, y los temas y plugins pendientes (fue lo que permitió instalar Contact Form 7). El 16-12-2026, después de exportar el contenido, actualicé Yoast SEO (29.1), WP Mail SMTP (4.11.0), W3 Total Cache (2.11.1), BackWPup (5.7.9), Astra (4.14.5) y las traducciones. WordPress 7.2 queda pendiente: por ahora solo se ofrece en inglés (`en_US`) y cambiaría el idioma del panel. | **Escritorio > Actualizaciones** |
 | 2 | Contraseña fuerte y única | Contraseña de 12 caracteres o más, distinta de la de otros sitios, guardada en un gestor de contraseñas. La contraseña de aplicación de Gmail que usa WP Mail SMTP es exclusiva para el sitio. | **Usuarios > Perfil** |
 | 3 | Usuario distinto de «admin» | **Pendiente:** el administrador actual se llama `admin`. Paso a seguir: crear un usuario Administrador nuevo con otro nombre, entrar con él, borrar `admin` y atribuir su contenido al nuevo usuario. Mientras tanto, Loginizer limita los intentos de acceso. | **Usuarios > Añadir nuevo** |
 | 4 | HTTPS | El sitio carga con `https://` (Lighthouse lo confirma en Buenas prácticas: 100). | Barra del navegador |
 | 5 | Pocos plugins, de fuentes confiables | Todos los plugins vienen del repositorio oficial. Los que no son de la etapa 1 (WooCommerce, Smush, Wordfence) no están instalados. | **Plugins > Plugins instalados** |
-| 6 | Copias de seguridad | BackWPup con base de datos, archivos y lista de plugins; el `.zip` se descarga al computador (fuera del servidor). Pasos en el [`README.md`](../README.md#respaldo-y-reinstalación-en-otro-servidor). | **BackWPup > Respaldos** |
+| 6 | Copias de seguridad | BackWPup configurado (archivos mensual, base de datos semanal), pero InfinityFree bloquea WP-Cron y el trabajo no llega a ejecutarse. Respaldo real: **Herramientas > Exportar** (`.xml`) más phpMyAdmin y el Administrador de archivos, todo descargado al computador. Pasos en el [`README.md`](../README.md#respaldo-y-reinstalación-en-otro-servidor). | **BackWPup > Respaldos** |
 | 7 | Cuidar lo que comparto | Ninguna contraseña, clave SMTP ni dato de `wp-config.php` está en este repositorio ni en los chats con IA. | Este repo |
 
 ## Protección extra en la etapa 1
@@ -22,12 +22,13 @@ Revisión del sitio en producción con la guía [`buenas-practicas-seguridad.md`
 
 ## Checklist antes de entregar
 
-- [ ] WordPress, Astra y plugins actualizados (sin avisos en **Escritorio > Actualizaciones**).
+- [x] Astra, plugins y traducciones actualizados (16-12-2026). WordPress 7.2 pendiente hasta que salga en español.
 - [ ] Contraseña fuerte y única.
 - [ ] Usuario administrador distinto de «admin».
 - [ ] Solo plugins que uso: Yoast SEO, Contact Form 7, WP Mail SMTP, BackWPup, W3 Total Cache, Loginizer y Akismet.
 - [ ] Temas sobrantes eliminados (queda Astra + uno de respaldo).
-- [ ] Respaldo reciente con BackWPup descargado a mi computador.
+- [x] Exportación del contenido (`.xml`) descargada a mi computador antes de actualizar (16-12-2026).
+- [ ] Respaldo completo de la base de datos con phpMyAdmin (BackWPup no corre en InfinityFree gratis).
 - [ ] Mensaje de prueba del formulario recibido en el correo.
 - [ ] Ninguna clave dentro del repo (`git grep -i "password\|contraseña"` no muestra claves reales).
 

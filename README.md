@@ -53,6 +53,8 @@ Construí el sitio **directamente en InfinityFree** (WordPress instalado con Sof
 4. **BackWPup > Trabajos > Ejecutar ahora**. Al terminar, en **BackWPup > Respaldos** descargo el `.zip` a mi computador.
 5. Frecuencia: antes de cada cambio grande (tema, plugins, actualizaciones) y al menos una vez por semana.
 
+> **Límite real en InfinityFree (probado el 16-12-2026):** el hosting gratuito bloquea WP-Cron, así que el trabajo de BackWPup queda programado (archivos mensual, base de datos semanal) pero no llega a ejecutarse. Por eso, antes de actualizar, uso el respaldo de emergencia de abajo y, como mínimo, **Herramientas > Exportar > Todo el contenido** (archivo `.xml` con entradas, páginas, menús y medios), que fue lo que hice antes de las actualizaciones del 16-12-2026.
+
 Respaldo de emergencia sin plugin: desde el panel de InfinityFree, **phpMyAdmin > Exportar** (base de datos `.sql`) y **Administrador de archivos** (descargar `htdocs/wp-content`).
 
 ### Cómo lo reinstalo en un servidor nuevo
@@ -72,11 +74,11 @@ Respaldo de emergencia sin plugin: desde el panel de InfinityFree, **phpMyAdmin 
 
 | Plugin | Para qué lo uso | Gratis o de pago | Versión |
 |---|---|---|---|
-| Yoast SEO | SEO: títulos, descripciones meta y sitemap | Gratis | 28.9 |
+| Yoast SEO | SEO: títulos, descripciones meta y sitemap | Gratis | 29.1 |
 | Contact Form 7 | Formulario de contacto (nombre, correo, mensaje) | Gratis | 6.2.6 |
-| BackWPup | Copias de seguridad | Gratis | 5.7.8 |
-| WP Mail SMTP | Envía los correos del formulario por SMTP (Gmail), porque InfinityFree gratis no permite la función `mail()` de PHP | Gratis | 4.10.5 |
-| W3 Total Cache | Caché de páginas para que el sitio cargue más rápido (vino con el instalador) | Gratis | 2.11.0 |
+| BackWPup | Copias de seguridad | Gratis | 5.7.9 |
+| WP Mail SMTP | Envía los correos del formulario por SMTP (Gmail), porque InfinityFree gratis no permite la función `mail()` de PHP | Gratis | 4.11.0 |
+| W3 Total Cache | Caché de páginas para que el sitio cargue más rápido (vino con el instalador) | Gratis | 2.11.1 |
 | Loginizer | Limita intentos de inicio de sesión (protección contra fuerza bruta; vino con el instalador) | Gratis | 2.1.4 |
 | Akismet | Anti-spam de comentarios (instalado, inactivo: los comentarios están cerrados) | Gratis para uso personal | 5.7.2 |
 
