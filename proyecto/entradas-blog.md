@@ -1,6 +1,6 @@
 # Entradas del blog · For Magos
 
-Las 3 entradas del checkpoint, listas para publicar. Cada una cumple la lista de la guía `guia-entrada-paginas-y-seo.md`: título con la palabra clave, primer párrafo que explica el tema, subtítulos H2, categoría, imagen con texto alternativo, enlace interno, llamada a la acción y campos de Yoast SEO.
+Las 3 entradas del checkpoint. **Estado: publicadas el 16-12-2026** en la categoría [Coleccionismo](https://formagos.infinityfreeapp.com/category/coleccionismo/), con Yoast SEO y legibilidad en verde («Bien»). Cada una cumple la lista de la guía `guia-entrada-paginas-y-seo.md`: título con la palabra clave, primer párrafo que explica el tema, subtítulos H2, categoría, imagen con texto alternativo, enlace interno, llamada a la acción y campos de Yoast SEO.
 
 ## Cómo publicarlas
 
@@ -12,11 +12,13 @@ Las 3 entradas del checkpoint, listas para publicar. Cada una cumple la lista de
 6. **Publicar** y abrir la entrada para revisar que se vea con el estilo del sitio.
 7. Comentarios: dejarlos cerrados (Akismet queda instalado por si se abren más adelante).
 
-| # | Entrada | Frase clave | Slug |
+| # | Entrada | Frase clave | URL publicada |
 |---|---|---|---|
-| 1 | Cómo reconocer una camiseta de fútbol original | camiseta de fútbol original | `como-reconocer-camiseta-futbol-original` |
-| 2 | Camisetas retro de fútbol: guía para empezar tu colección | camisetas retro de fútbol | `camisetas-retro-futbol-guia-coleccion` |
-| 3 | Cómo cuidar tu camiseta de fútbol para que dure años | cuidar camiseta de fútbol | `como-cuidar-camiseta-de-futbol` |
+| 1 | Cómo reconocer una camiseta de fútbol original | camiseta de fútbol original | [/2026/12/16/como-reconocer-camiseta-futbol-original/](https://formagos.infinityfreeapp.com/2026/12/16/como-reconocer-camiseta-futbol-original/) |
+| 2 | Camisetas retro de fútbol: guía para empezar tu colección | camisetas retro de fútbol | [/2026/12/16/camisetas-retro-futbol-guia-coleccion/](https://formagos.infinityfreeapp.com/2026/12/16/camisetas-retro-futbol-guia-coleccion/) |
+| 3 | Cómo cuidar tu camiseta de fútbol para que dure años | cuidar camiseta de fútbol | [/2026/12/16/como-cuidar-camiseta-de-futbol/](https://formagos.infinityfreeapp.com/2026/12/16/como-cuidar-camiseta-de-futbol/) |
+
+> Los enlaces permanentes de las entradas usan fecha (`/AAAA/MM/DD/slug/`); las páginas no (`/catalogo/`). Por eso los enlaces internos entre entradas apuntan a la URL con fecha.
 
 ---
 
@@ -24,8 +26,8 @@ Las 3 entradas del checkpoint, listas para publicar. Cada una cumple la lista de
 
 **Título:** Cómo reconocer una camiseta de fútbol original: 6 detalles que no fallan
 **Categoría:** Coleccionismo
-**Imagen destacada:** detalle del escudo bordado y la etiqueta interior de una camiseta.
-**Texto alternativo:** Escudo bordado y etiqueta interior con código de producto de una camiseta de fútbol original
+**Imagen destacada (usada):** foto del catálogo «Chelsea · Local azul».
+**Texto alternativo:** Camiseta local del Chelsea azul con diseño marmoleado
 
 **Yoast SEO**
 - **Frase clave:** camiseta de fútbol original
@@ -71,8 +73,8 @@ En For Magos revisamos cada camiseta antes de venderla. Si quieres saber si un m
 
 **Título:** Camisetas retro de fútbol: guía para empezar tu colección
 **Categoría:** Coleccionismo
-**Imagen destacada:** camiseta retro colgada junto a otras camisetas de distintas décadas.
-**Texto alternativo:** Colección de camisetas retro de fútbol de distintas décadas colgadas en una pared
+**Imagen destacada (usada):** foto del catálogo «Colo-Colo · Retro negra Pony».
+**Texto alternativo:** Camiseta retro negra de Colo-Colo marca Pony con auspicio Lada
 
 **Yoast SEO**
 - **Frase clave:** camisetas retro de fútbol
@@ -114,8 +116,8 @@ En nuestro **[Catálogo](/catalogo/)** tenemos camisetas actuales y retro de la 
 
 **Título:** Cómo cuidar tu camiseta de fútbol para que dure años
 **Categoría:** Coleccionismo
-**Imagen destacada:** camiseta de fútbol doblada al revés junto a un detergente suave.
-**Texto alternativo:** Camiseta de fútbol doblada al revés antes de lavarla, con el número y el estampado hacia adentro
+**Imagen destacada (usada):** foto del catálogo «Brasil · Local amarilla».
+**Texto alternativo:** Camiseta local de Brasil amarilla con cuello y puños verdes
 
 **Yoast SEO**
 - **Frase clave:** cuidar camiseta de fútbol

@@ -128,9 +128,9 @@ Como uso un tema descargado, mis `.md` quedan directamente en `proyecto/` (sin c
 |---|---|---|---|
 | 1 | Publica tu sitio | WordPress en producción en InfinityFree | https://formagos.infinityfreeapp.com |
 | 2 | Decisiones de tu sitio | Plugins, 5 páginas, Gantt y Plan B | [`proyecto/decisiones.md`](proyecto/decisiones.md) |
-| 3 | Checkpoint | Astra activo, Inicio y Contacto en el menú, 3 entradas y `decisiones.md` corregido | [`decisiones.md`](proyecto/decisiones.md#cambios-respecto-de-la-sumativa-2) · [`entradas-blog.md`](proyecto/entradas-blog.md) |
+| 3 | Checkpoint | Astra activo, Inicio y Contacto en el menú, 3 entradas **publicadas** en [Coleccionismo](https://formagos.infinityfreeapp.com/category/coleccionismo/) y `decisiones.md` corregido | [`decisiones.md`](proyecto/decisiones.md#cambios-respecto-de-la-sumativa-2) · [`entradas-blog.md`](proyecto/entradas-blog.md) |
 | 4 | Entrega final | Sitio con tema activo, formulario funcionando, README, plan de continuidad y Lighthouse | Este README · [`plan-de-continuidad.md`](proyecto/plan-de-continuidad.md) · [`lighthouse.md`](proyecto/lighthouse.md) |
 
 ## Uso de IA
 
-- **Claude:** me ayudó a instalar y configurar WordPress en InfinityFree, personalizar Astra con el CSS de For Magos, configurar Contact Form 7 redactar este README, el plan de continuidad y el análisis de Lighthouse, completar la sección de cambios de `decisiones.md`, escribir los borradores de las 3 entradas del blog y armar la checklist de seguridad. Revisé los textos y puedo explicar cada paso.
+- **Claude:** me ayudó a instalar y configurar WordPress en InfinityFree, personalizar Astra con el CSS de For Magos, configurar Contact Form 7, redactar este README, el plan de continuidad y el análisis de Lighthouse, completar la sección de cambios de `decisiones.md`, escribir y publicar las 3 entradas del blog (con sus campos de Yoast SEO), agregar el CSS del blog en el Personalizador y armar la checklist de seguridad. Revisé los textos y puedo explicar cada paso.
